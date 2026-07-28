@@ -217,13 +217,17 @@ a {
   margin-left: 0;
 }
 
-.collaboration-note a {
-  color: #1772d0;
-  font-weight: bold;
+.bio-link {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
-.collaboration-note a:hover {
+.bio-link:hover,
+.bio-link:focus-visible {
+  color: #1772d0;
   text-decoration: underline;
 }
 
@@ -301,7 +305,6 @@ a {
   background-color: #777; /* 点击时更浅灰色 */
   transform: translateY(0); /* 点击时复位 */
 }
-
 
 
 
