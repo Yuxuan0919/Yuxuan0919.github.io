@@ -134,6 +134,16 @@ a {
   transition: transform 0.3s ease; /* 添加动态效果 */
 }
 
+.project-image--contain {
+  background: #fff;
+}
+
+.project-image--contain img {
+  object-fit: contain;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
 .project-image:hover img {
   transform: scale(1.05); /* 鼠标悬停时图片略微放大 */
 }
@@ -203,6 +213,41 @@ a {
   font-style: italic;
 }
 
+.status--flush {
+  margin-left: 0;
+}
+
+.collaboration-note a {
+  color: #1772d0;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.collaboration-note a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .project-item {
+    flex-direction: column;
+  }
+
+  .project-image {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    margin: 0 0 20px;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
 
 
 
@@ -256,8 +301,6 @@ a {
   background-color: #777; /* 点击时更浅灰色 */
   transform: translateY(0); /* 点击时复位 */
 }
-
-
 
 
 
