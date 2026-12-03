@@ -1,20 +1,11 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Yuxuan Yao’s academic homepage. Research on video world models and multimodal foundation models.">
     <title>Yuxuan Yao - 姚宇轩</title>
-
-    <!-- Favicon Links -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="images/favicon/site.webmanifest">
-
-    <!-- CSS Link -->
     <link rel="stylesheet" href="stylesheet.css">
-
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
   </head>
 
@@ -62,141 +53,129 @@
               </tbody>
             </table>
 
-
-
-
-            <!-- Biography Section -->
-            <div class="section">
-              <h2 class="section-title">Biography</h2>
-              <p>
-                <strong>
-                  I am a senior undergraduate student at the School of Data Science, Fudan University.
-                  I will pursue a Ph.D. at Fudan University and Shanghai Innovation Institution,
-                  supervised by Prof.
-                  <a class="bio-link" href="https://sites.google.com/site/zhusiyucs/home" target="_blank" rel="noopener noreferrer">Siyu Zhu</a>,
-                  Dr.
-                  <a class="bio-link" href="https://jingdongwang2017.github.io/" target="_blank" rel="noopener noreferrer">Jingdong Wang</a>
-                  and Prof.
-                  <a class="bio-link" href="https://ai3.fudan.edu.cn/info/1088/1494.htm" target="_blank" rel="noopener noreferrer">Yuan Qi</a>.
-                  I previously worked with Prof.
-                  <a class="bio-link" href="https://lzrobots.github.io/" target="_blank" rel="noopener noreferrer">Li Zhang</a>.
-                </strong>
-              </p>
-
-              <ul class="honor-list">
-                <li><strong>Outstanding Graduate of Shanghai</strong>, 2026.05</li>
-                <li><strong>Fudan University College Star</strong> (10 recipients university-wide), 2026.04</li>
-                <li><strong>National Scholarship</strong>, 2025</li>
-                <li><strong>National Scholarship</strong>, 2023</li>
-                <li><strong>Fudan University Outstanding Student Scholarship</strong>, 2024</li>
-              </ul>
-            </div>
-
-            <!-- Research Interest Section -->
-            <div class="section">
-              <h2 class="section-title">Research Interest</h2>
-              <ul>
-                <li><strong>Computer Vision</strong></li>
-                <li><strong>Generative Models</strong></li>
-              </ul>
-            </div>
-
-            <!-- Projects & Publications Section -->
-            <div class="section">
-              <h2 class="section-title">Projects &amp; Publications</h2>
-
-              <!-- Prompt Reinjection -->
-              <div class="project-item">
-                <div class="project-image project-image--contain">
-                  <img src="images/cover/PromptReinjection/prompt-reinjection.png" alt="Prompt Reinjection method overview">
-                  <div class="tag">Image Generation</div>
+            <main>
+              <section class="section" id="about">
+                <h2 class="section-title">About Me</h2>
+                <div class="bio">
+                  <p>
+                    I’m a first-year Ph.D candidate in Fudan University and Shanghai Innovation Institution, supervised by
+                    <a class="bio-link" href="https://sites.google.com/site/zhusiyucs/home" target="_blank" rel="noopener noreferrer">Prof. Siyu Zhu</a>,
+                    <a class="bio-link" href="https://jingdongwang2017.github.io/" target="_blank" rel="noopener noreferrer">Dr. Jingdong Wang</a> and
+                    <a class="bio-link" href="https://ai3.fudan.edu.cn/info/1088/1494.htm" target="_blank" rel="noopener noreferrer">Prof. Yuan Qi</a>.
+                    I earned my B.Sc. from the School of Data Science at Fudan University and work closely with
+                    <a class="bio-link" href="https://lzrobots.github.io/" target="_blank" rel="noopener noreferrer">Prof. Li Zhang</a>.
+                  </p>
+                  <p>My research focuses on <strong>video world models</strong> and <strong>multimodal foundation models</strong>.</p>
                 </div>
+              </section>
 
-                <div class="project-info">
-                  <h3>Prompt Reinjection: Alleviating Prompt Forgetting in Multimodal Diffusion Transformers</h3>
+              <section class="section" id="publications">
+                <h2 class="section-title">Publications</h2>
+                <ol class="publications">
+                  <li>
+                    <article class="publication">
+                      <div class="publication-image">
+                        <img src="images/thumbnails/prompt-reinjection.webp" alt="Prompt Reinjection method overview" width="420" height="422" loading="lazy" decoding="async">
+                      </div>
+                      <div class="publication-details">
+                        <p class="venue">ICML 2026</p>
+                        <h3>Prompt Reinjection: Alleviating Prompt Forgetting in Multimodal Diffusion Transformers</h3>
+                        <p class="authors"><strong>Yuxuan Yao</strong>*, Yuxuan Chen*, Hui Li, Kaihui Cheng, Qipeng Guo, Yuwei Sun, Zilong Dong, Jingdong Wang, Siyu Zhu†</p>
+                        <ul class="publication-links">
+                          <li><a href="https://arxiv.org/pdf/2602.06886">Paper</a></li>
+                          <li><a href="https://github.com/fudan-generative-vision/PromptReinjection">Code</a></li>
+                          <li><a href="https://huggingface.co/fudan-generative-ai/PromptReinjection">Model</a></li>
+                        </ul>
+                      </div>
+                    </article>
+                  </li>
 
-                  <p><strong>Authors:</strong> <b>Yuxuan Yao</b>*, Yuxuan Chen*, Hui Li, Kaihui Cheng, Qipeng Guo, Yuwei Sun, Zilong Dong, Jingdong Wang, Siyu Zhu†</p>
-                  <p><strong>Venue:</strong> <span class="status status--flush">ICML 2026</span></p>
+                  <li>
+                    <article class="publication">
+                      <div class="publication-image">
+                        <img src="images/thumbnails/bard-vl.webp" alt="BARD-VL benchmark comparison" width="412" height="428" loading="lazy" decoding="async">
+                      </div>
+                      <div class="publication-details">
+                        <p class="venue">ACM MM 2026 <span>· Oral</span></p>
+                        <h3>BARD: Bridging AutoRegressive and Diffusion Vision-Language Models Via Highly Efficient Progressive Block Merging and Stage-Wise Distillation</h3>
+                        <p class="authors">Baoyou Chen, Hanchen Xia, Peng Tu, Haojun Shi, Liwei Zhang, <strong>Yuxuan Yao</strong>, Weihao Yuan, Siyu Zhu†</p>
+                        <ul class="publication-links">
+                          <li><a href="https://arxiv.org/pdf/2604.16514">Paper</a></li>
+                          <li><a href="https://fudan-generative-vision.github.io/Bard-VL/">Project</a></li>
+                          <li><a href="https://github.com/fudan-generative-vision/Bard-VL">Code</a></li>
+                        </ul>
+                      </div>
+                    </article>
+                  </li>
 
-                  <p><strong>Description:</strong> We identify prompt forgetting in multimodal diffusion transformers and introduce a training-free reinjection method that restores shallow-layer text features in deeper blocks, improving instruction following with minimal overhead.</p>
-                  <div class="links">
-                    <a href="https://arxiv.org/pdf/2602.06886" class="paper-link">PDF</a>
-                    <a href="https://github.com/fudan-generative-vision/PromptReinjection" class="paper-link">Github</a>
-                    <a href="https://huggingface.co/fudan-generative-ai/PromptReinjection" class="paper-link">Model</a>
-                  </div>
-                </div>
-              </div>
+                  <li>
+                    <article class="publication">
+                      <div class="publication-image">
+                        <img src="images/thumbnails/reflective-gaussian-splatting.webp" alt="Reflective Gaussian Splatting rendering comparison" width="720" height="234" loading="lazy" decoding="async">
+                      </div>
+                      <div class="publication-details">
+                        <p class="venue">ICLR 2025</p>
+                        <h3>Reflective Gaussian Splatting</h3>
+                        <p class="authors"><strong>Yuxuan Yao</strong>*, Zixuan Zeng*, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
+                        <ul class="publication-links">
+                          <li><a href="https://arxiv.org/pdf/2412.19282">Paper</a></li>
+                          <li><a href="https://fudan-zvg.github.io/ref-gaussian/">Project</a></li>
+                          <li><a href="https://github.com/fudan-zvg/ref-gaussian">Code</a></li>
+                        </ul>
+                      </div>
+                    </article>
+                  </li>
 
-              <!-- BARD -->
-              <div class="project-item">
-                <div class="project-image project-image--contain">
-                  <img src="images/cover/BARD/bard-vl-radar.png" alt="BARD-VL benchmark comparison">
-                  <div class="tag">Vision-Language Model</div>
-                </div>
+                  <li>
+                    <article class="publication">
+                      <div class="publication-image">
+                        <img src="images/thumbnails/irgs.webp" alt="Inter-Reflective Gaussian Splatting reconstruction" width="420" height="420" loading="lazy" decoding="async">
+                      </div>
+                      <div class="publication-details">
+                        <p class="venue">CVPR 2025</p>
+                        <h3>IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</h3>
+                        <p class="authors">Chun Gu, Xiaofei Wei, Zixuan Zeng, <strong>Yuxuan Yao</strong>, Li Zhang†</p>
+                        <ul class="publication-links">
+                          <li><a href="https://arxiv.org/abs/2412.15867">Paper</a></li>
+                          <li><a href="https://fudan-zvg.github.io/IRGS">Project</a></li>
+                          <li><a href="https://github.com/fudan-zvg/IRGS">Code</a></li>
+                        </ul>
+                      </div>
+                    </article>
+                  </li>
+                </ol>
+              </section>
 
-                <div class="project-info">
-                  <h3>BARD: Bridging AutoRegressive and Diffusion Vision-Language Models Via Highly Efficient Progressive Block Merging and Stage-Wise Distillation</h3>
+              <section class="section" id="honors">
+                <h2 class="section-title">Honors</h2>
+                <ul class="honor-list">
+                  <li><strong>Outstanding Graduate of Shanghai</strong>, 2026.05</li>
+                  <li><strong>Fudan University College Star</strong> (10 recipients university-wide), 2026.04</li>
+                  <li><strong>National Scholarship</strong>, 2025</li>
+                  <li><strong>National Scholarship</strong>, 2023</li>
+                  <li><strong>Fudan University Outstanding Student Scholarship</strong>, 2024</li>
+                </ul>
+              </section>
 
-                  <p><strong>Authors:</strong> Baoyou Chen, Hanchen Xia, Peng Tu, Haojun Shi, Liwei Zhang, <b>Yuxuan Yao</b>, Weihao Yuan, Siyu Zhu†</p>
-                  <p><strong>Venue:</strong> <span class="status status--flush">ACM MM 2026 Oral</span></p>
+              <section class="section" id="experiences">
+                <h2 class="section-title">Experiences</h2>
+                <h3>Tencent ARC Lab <span class="experience-role">· Research Intern · <strong>Project Up</strong></span></h3>
+                <p>
+                  <small><time datetime="2026-10">2026.10</time> – Present</small><br>
+                  Research on video world models, with a focus on causal diffusion for video generation.
+                </p>
+              </section>
 
-                  <p><strong>Description:</strong> BARD converts pretrained autoregressive vision-language models into efficient diffusion VLMs via progressive supervised block merging and stage-wise intra-dVLM distillation, achieving up to 3&times; decoding throughput while preserving multimodal performance.</p>
-                  <div class="links">
-                    <a href="https://arxiv.org/pdf/2604.16514" class="paper-link">PDF</a>
-                    <a href="https://fudan-generative-vision.github.io/Bard-VL/" class="paper-link">Project</a>
-                    <a href="https://github.com/fudan-generative-vision/Bard-VL" class="paper-link">Github</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Ref-GS -->
-              <div class="project-item">
-                <div class="project-image">
-                  <img src="images/cover/refGS/refGS.png" alt="3D Reconstruction">
-                  <div class="tag">3D Reconstruction</div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Reflective Gaussian Splatting</h3>
-
-                  <p><strong>Authors:</strong> <b>Yuxuan Yao</b>*, Zixuan Zeng*, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
-                  <p><strong>Venue:</strong> <span class="status status--flush">ICLR 2025</span></p>
-
-                  <p><strong>Description:</strong> Ref-Gaussian is a framework for real-time high-quality rendering that integrates physically based deferred rendering and Gaussian-grounded inter-reflection to unify reflective and non-reflective scene reconstruction.</p>
-                  <div class="links">
-                    <a href="https://arxiv.org/pdf/2412.19282" class="paper-link">PDF</a>
-                    <a href="https://fudan-zvg.github.io/ref-gaussian/" class="paper-link">Project</a>
-                    <a href="https://github.com/fudan-zvg/ref-gaussian" class="paper-link">Github</a>
-                  </div>
-                </div>
-              </div>
-
-
-              <!-- IRGS -->
-              <div class="project-item">
-                <div class="project-image">
-                  <img src="images/cover/IRGS/IRGS.jpg" alt="3D Reconstruction">
-                  <div class="tag">3D Reconstruction</div>
-                </div>
-
-                <div class="project-info">
-                  <h3>IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</h3>
-
-                  <p><strong>Authors:</strong> Chun Gu, Xiaofei Wei, Zixuan Zeng, <b>Yuxuan Yao</b>, Li Zhang†</p>
-                  <p><strong>Venue:</strong> <span class="status status--flush">CVPR 2025</span></p>
-
-                  <p><strong>Description:</strong> In this paper, we introduce inter-reflective Gaussian splatting for inverse rendering. We apply the full rendering equation without simplification and compute incident radiance on the fly using the proposed differentiable 2D Gaussian ray tracing. </p>
-                  <div class="links">
-                    <a href="https://arxiv.org/abs/2412.15867" class="paper-link">PDF</a>
-                    <a href="https://fudan-zvg.github.io/IRGS" class="paper-link">Project</a>
-                    <a href="https://github.com/fudan-zvg/IRGS" class="paper-link">Github</a>
-                  </div>
-                </div>
-              </div>
-
-
-
-            </div>
+              <section class="section" id="academic-service">
+                <h2 class="section-title">Academic Service</h2>
+                <h3>Reviewer</h3>
+                <ul class="service-list">
+                  <li>ICLR 2026</li>
+                  <li>NeurIPS 2026</li>
+                  <li>IEEE TVCG 2026</li>
+                </ul>
+              </section>
+            </main>
           </td>
         </tr>
       </tbody>
